@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HOME PAGE */
+
+.home-container {
+    background: white;
+    width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.description {
+    margin: 15px 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.features ul {
+    text-align: left;
+    margin: 15px 0;
+}
+
+.start-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background: #5563c1;
+}
+
+/* TRACKER PAGE */
+
+.app-container {
+    background: white;
+    width: 420px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+}
+
+#taskCounter {
+    color: #666;
+    margin: 10px 0;
+}
+
+.task-input-section {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5563c1;
+}
+
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #f2f2f2;
+    padding: 10px;
+    border-radius: 6px;
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    transition: 0.2s;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+}
+
+/* DARK MODE */
+
+.dark-mode {
+    background: #1e1e1e;
+}
+
+.dark-mode .app-container,
+.dark-mode .home-container {
+    background: #2c2c2c;
+    color: white;
+}
+
+.dark-mode li {
+    background: #3c3c3c;
+}
